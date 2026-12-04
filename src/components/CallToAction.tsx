@@ -8,7 +8,7 @@ export function CallToAction() {
   return (
     <section aria-labelledby="cta-title" className="relative overflow-hidden bg-gold text-ink">
       <img
-        src={img('graduacao-faixa.jpg')}
+        src={img('graduacao-faixa.webp')}
         alt=""
         aria-hidden
         loading="lazy"

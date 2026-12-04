@@ -1,5 +1,4 @@
-import { AnimatePresence, motion } from 'framer-motion'
-import { ChevronLeft, ChevronRight, Expand, X } from 'lucide-react'
+﻿import { ChevronLeft, ChevronRight, Expand, X } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { site } from '../config/site'
 import { gallery } from '../data/content'
@@ -93,16 +92,12 @@ export function Gallery() {
         </ul>
       </div>
 
-      <AnimatePresence>
-        {current && (
-          <motion.div
+      {current && (
+          <div
             role="dialog"
             aria-modal="true"
             aria-label="Visualização da foto"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/95 p-4 backdrop-blur-sm"
+            className="anim-fade fixed inset-0 z-[60] flex items-center justify-center bg-ink/95 p-4"
             onClick={close}
           >
             <button
@@ -125,19 +120,16 @@ export function Gallery() {
             >
               <ChevronLeft className="h-5 w-5" />
             </button>
-            <motion.figure
+            <figure
               key={current.src}
-              initial={{ opacity: 0, scale: 0.97 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.3 }}
-              className="max-h-full max-w-3xl"
+              className="anim-fade max-h-full max-w-3xl"
               onClick={(e) => e.stopPropagation()}
             >
               <img src={current.src} alt={current.alt} className="max-h-[80vh] w-auto rounded-xl object-contain" />
               <figcaption className="mt-4 text-center text-sm text-mute">
                 {current.alt} · {(index ?? 0) + 1}/{gallery.length}
               </figcaption>
-            </motion.figure>
+            </figure>
             <button
               type="button"
               onClick={(e) => {
@@ -149,9 +141,8 @@ export function Gallery() {
             >
               <ChevronRight className="h-5 w-5" />
             </button>
-          </motion.div>
-        )}
-      </AnimatePresence>
+          </div>
+      )}
     </section>
   )
 }

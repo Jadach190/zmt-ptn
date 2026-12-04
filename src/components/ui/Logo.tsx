@@ -5,7 +5,7 @@ export function Logo({ compact = false }: { compact?: boolean }) {
   return (
     <a href="#inicio" className="group flex items-center gap-3" aria-label={`${site.fullName} — voltar ao início`}>
       <img
-        src={img('logo.jpg')}
+        src={img('logo.webp')}
         alt=""
         width={44}
         height={44}

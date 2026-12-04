@@ -1,4 +1,3 @@
-import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { site } from '../config/site'
@@ -28,8 +27,8 @@ export function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ease-out-soft ${
-        scrolled || open ? 'border-b border-line/80 bg-ink/85 backdrop-blur-xl' : 'border-b border-transparent'
+      className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300 ${
+        scrolled || open ? 'border-line/80 bg-ink/95' : 'border-transparent bg-transparent'
       }`}
     >
       <div className="container-x flex h-[4.5rem] items-center justify-between gap-6">
@@ -81,26 +80,15 @@ export function Header() {
         </div>
       </div>
 
-      <AnimatePresence>
-        {open && (
-          <motion.nav
-            id="mobile-menu"
-            aria-label="Menu mobile"
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: '100dvh' }}
-            exit={{ opacity: 0, height: 0 }}
-            transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden bg-ink lg:hidden"
-          >
+      {open && (
+          <nav id="mobile-menu" aria-label="Menu mobile" className="anim-fade h-[100dvh] overflow-hidden bg-ink lg:hidden">
             <div className="container-x flex h-[calc(100dvh-4.5rem)] flex-col justify-between pb-10 pt-6">
               <ul className="flex flex-col">
                 {navLinks.map((l, i) => (
-                  <motion.li
+                  <li
                     key={l.href}
-                    initial={{ opacity: 0, x: -16 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: 0.08 + i * 0.05 }}
-                    className="border-b border-line"
+                    style={{ animationDelay: `${0.06 + i * 0.05}s` }}
+                    className="anim-slide border-b border-line"
                   >
                     <a
                       href={l.href}
@@ -110,7 +98,7 @@ export function Header() {
                       {l.label}
                       <span className="text-sm text-gold">0{i + 1}</span>
                     </a>
-                  </motion.li>
+                  </li>
                 ))}
               </ul>
               <div className="flex flex-col gap-3">
@@ -132,9 +120,8 @@ export function Header() {
                 </a>
               </div>
             </div>
-          </motion.nav>
-        )}
-      </AnimatePresence>
+          </nav>
+      )}
     </header>
   )
 }

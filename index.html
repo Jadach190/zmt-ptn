@@ -30,13 +30,15 @@
     <link rel="icon" type="image/jpeg" href="/favicon.jpg" />
     <link rel="apple-touch-icon" href="/favicon.jpg" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="/images/equipe-ct.webp"
+      imagesrcset="/images/equipe-ct-640.webp 640w, /images/equipe-ct.webp 1179w"
+      imagesizes="(min-width: 1024px) 40vw, (min-width: 576px) 576px, 100vw"
+      fetchpriority="high"
     />
-    <link rel="preload" as="image" href="/images/equipe-ct.webp" />
 
     <script type="application/ld+json">
       {

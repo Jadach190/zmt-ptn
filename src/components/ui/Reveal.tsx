@@ -1,5 +1,4 @@
-import { motion } from 'framer-motion'
-import type { ReactNode } from 'react'
+import { type CSSProperties, type ReactNode, useEffect, useRef, useState } from 'react'
 
 type Props = {
   children: ReactNode
@@ -8,17 +7,39 @@ type Props = {
   className?: string
 }
 
-/** Entrada discreta ao rolar a página. Respeita “reduzir movimento” via MotionConfig. */
-export function Reveal({ children, delay = 0, y = 24, className }: Props) {
+/**
+ * Entrada discreta ao rolar a página, com IntersectionObserver + transição CSS
+ * (sem biblioteca de animação). Respeita “reduzir movimento” via CSS.
+ */
+export function Reveal({ children, delay = 0, y = 24, className = '' }: Props) {
+  const ref = useRef<HTMLDivElement>(null)
+  const [visible, setVisible] = useState(false)
+
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    if (!('IntersectionObserver' in window)) {
+      setVisible(true)
+      return
+    }
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setVisible(true)
+          io.disconnect()
+        }
+      },
+      { rootMargin: '0px 0px -60px 0px' },
+    )
+    io.observe(el)
+    return () => io.disconnect()
+  }, [])
+
+  const style = { '--reveal-y': `${y}px`, transitionDelay: `${delay}s` } as CSSProperties
+
   return (
-    <motion.div
-      className={className}
-      initial={{ opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '0px 0px -80px 0px' }}
-      transition={{ duration: 0.7, delay, ease: [0.22, 1, 0.36, 1] }}
-    >
+    <div ref={ref} style={style} className={`reveal ${visible ? 'is-visible' : ''} ${className}`}>
       {children}
-    </motion.div>
+    </div>
   )
 }

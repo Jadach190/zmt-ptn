@@ -23,7 +23,13 @@ Tudo fica em `src/config/site.ts`:
 - `phone` e `address`: ao preencher, aparecem na seção Contato (endereço também
   alimenta o link do Google Maps).
 
-Textos das seções: `src/data/content.ts`. Fotos: `public/images/`.
+Textos das seções: `src/data/content.ts`.
+
+## Fotos
+
+Os originais ficam em `image-sources/`. Para adicionar ou trocar uma foto,
+coloque o arquivo lá e rode `npm run images`: o script gera a versão WebP
+otimizada em `public/images/` (use `img('nome.webp')` no código).
 
 ## Publicar
 

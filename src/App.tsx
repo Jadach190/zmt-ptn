@@ -1,5 +1,4 @@
-import { MotionConfig } from 'framer-motion'
-import { About } from './components/About'
+﻿import { About } from './components/About'
 import { CallToAction } from './components/CallToAction'
 import { Classes } from './components/Classes'
 import { Contact } from './components/Contact'
@@ -11,7 +10,7 @@ import { Hero } from './components/Hero'
 
 export default function App() {
   return (
-    <MotionConfig reducedMotion="user">
+    <>
       <a
         href="#conteudo"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-gold focus:px-5 focus:py-3 focus:text-ink"
@@ -29,6 +28,6 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
-    </MotionConfig>
+    </>
   )
 }

@@ -7,7 +7,7 @@ export function Differentials() {
     <section
       id="diferenciais"
       aria-labelledby="diferenciais-title"
-      className="grain relative overflow-hidden border-t border-line bg-coal py-24 sm:py-32"
+      className="relative overflow-hidden border-t border-line bg-coal py-24 sm:py-32"
     >
       <div className="container-x relative">
         <SectionHeading
