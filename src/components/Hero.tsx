@@ -72,19 +72,20 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.96 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1.1, delay: 0.15, ease }}
-          className="relative mx-auto w-full max-w-md lg:col-span-5 lg:max-w-none"
+          className="relative mx-auto w-full max-w-xl lg:col-span-5 lg:max-w-none"
         >
-          <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-line">
-            <img
-              src={img('atleta-faixa-branca.jpg')}
-              alt="Atleta faixa branca da ZMT, de kimono preto, concentrado no tatame antes da luta"
-              width={480}
-              height={640}
-              fetchPriority="high"
-              className="h-full w-full object-cover grayscale-[35%] contrast-[1.05]"
-            />
-            <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-ink via-ink/10 to-transparent" />
-            <figcaption className="absolute inset-x-0 bottom-0 p-6 sm:p-7">
+          <div className="overflow-hidden rounded-[2rem] border border-line bg-coal">
+            <div className="aspect-[4/3] overflow-hidden">
+              <img
+                src={img('equipe-ct.webp')}
+                alt="Alunos kids e adultos do CT ZMT PTN reunidos no tatame, sob a frase “Uma vez ZMT, pra sempre ZMT”"
+                width={1179}
+                height={695}
+                fetchPriority="high"
+                className="h-full w-full object-cover object-center"
+              />
+            </div>
+            <figcaption className="border-t border-line p-6 sm:p-7">
               <p className="font-display text-3xl font-bold uppercase leading-none text-bone sm:text-4xl">
                 {site.tagline}
               </p>
