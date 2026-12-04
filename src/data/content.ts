@@ -53,14 +53,14 @@ export const classes: ClassItem[] = [
     message: 'Olá! Quero informações sobre as aulas de Jiu-Jitsu Adulto do CT ZMT PTN.',
   },
   {
-    title: 'Competição e Graduação',
-    kicker: 'Para quem quer ir além',
+    title: 'Graduação do Professor Tarcísio',
+    kicker: 'Professor responsável',
     description:
-      'A equipe representa a ZMT em campeonatos da região e celebra cada nova faixa em cerimônias de graduação ao lado dos mestres da Zé Mário Team.',
-    highlight: 'Cada conquista é fruto de treino — e é comemorada em família.',
+      'Momento da graduação do professor Tarcísio Souza, responsável pelo CT ZMT PTN, recebendo a nova faixa ao lado dos mestres da Zé Mário Team.',
+    highlight: 'Um professor que segue evoluindo para formar atletas e grandes seres humanos.',
     image: img('graduacao-faixa.jpg'),
-    alt: 'Mestre amarrando a nova faixa em aluno de kimono azul durante graduação',
-    message: 'Olá! Treino Jiu-Jitsu e quero saber como competir e graduar pela ZMT PTN.',
+    alt: 'Professor Tarcísio, de kimono azul, recebendo a nova faixa durante a graduação',
+    message: 'Olá! Quero saber mais sobre as aulas com o professor Tarcísio no CT ZMT PTN.',
   },
 ]
 
