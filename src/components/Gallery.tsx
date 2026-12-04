@@ -80,7 +80,7 @@ export function Gallery() {
                     loading="lazy"
                     decoding="async"
                     className={`w-full object-cover transition-all duration-700 ease-out-soft group-hover:scale-[1.04] ${
-                      item.span === 'tall' ? 'aspect-[3/4]' : 'aspect-square'
+                      item.span === 'tall' ? 'aspect-[3/4]' : item.span === 'wide' ? 'aspect-[3/2]' : 'aspect-square'
                     }`}
                   />
                   <span className="absolute inset-0 flex items-end justify-end bg-gradient-to-t from-ink/70 via-transparent to-transparent p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100">

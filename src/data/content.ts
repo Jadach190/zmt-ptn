@@ -111,4 +111,13 @@ export const gallery: GalleryItem[] = [
   { src: img('faixa-azul.jpg'), alt: 'Aluna de kimono azul em luta de campeonato', span: 'tall' },
   { src: img('atleta-faixa-roxa.jpg'), alt: 'Atleta faixa roxa da ZMT celebrando no palco', span: 'tall' },
   { src: img('2anos.jpg'), alt: 'Arte comemorativa: CT ZMT PTN 2 anos — forjando guerreiros dentro e fora do tatame' },
+  { src: img('equipe-ct.webp'), alt: 'Alunos kids e adultos do CT ZMT PTN reunidos no tatame', span: 'wide' },
+  { src: img('vitoria-faixa-roxa.jpg'), alt: 'Atleta faixa roxa da ZMT com o braço erguido pelo árbitro após vencer a luta', span: 'tall' },
+  { src: img('atleta-kimono-preto.jpg'), alt: 'Atleta faixa branca da ZMT, de kimono preto, pronto para a luta' },
+  { src: img('atleta-concentrado-pb.jpg'), alt: 'Atleta da ZMT concentrado antes de entrar no tatame, em preto e branco', span: 'tall' },
+  { src: img('luta-campeonato.jpg'), alt: 'Luta de Jiu-Jitsu em campeonato, com o árbitro acompanhando' },
+  { src: img('atleta-kimono-branco-pb.jpg'), alt: 'Atleta da ZMT de kimono branco, de olhos fechados, ao lado da equipe', span: 'tall' },
+  { src: img('atleta-faixa-roxa-aquecimento.jpg'), alt: 'Atleta faixa roxa da ZMT com fones de ouvido antes da luta', span: 'wide' },
+  { src: img('atleta-retrato.jpg'), alt: 'Retrato de atleta da ZMT olhando para o alto', span: 'tall' },
+  { src: img('atleta-pb.jpg'), alt: 'Atleta de cabeça baixa em momento de concentração, em preto e branco', span: 'tall' },
 ]
