@@ -1,0 +1,114 @@
+﻿import type { LucideIcon } from 'lucide-react'
+import { Award, Flame, HeartHandshake, Medal, ShieldCheck, Users } from 'lucide-react'
+import { img } from '../lib/assets'
+
+export const navLinks = [
+  { href: '#sobre', label: 'Sobre' },
+  { href: '#aulas', label: 'Aulas' },
+  { href: '#diferenciais', label: 'Diferenciais' },
+  { href: '#galeria', label: 'Galeria' },
+  { href: '#contato', label: 'Contato' },
+] as const
+
+/** Números reais, extraídos do Instagram da equipe. */
+export const facts = [
+  { value: '1996', label: 'Zé Mário Team desde' },
+  { value: '2 anos', label: 'de CT em PTN (abr/2024)' },
+  { value: 'Kids', label: '& adultos no tatame' },
+  { value: '4', label: 'filiais ZMT na região' },
+] as const
+
+/** Valores impressos no material oficial de 2 anos do CT. */
+export const values = ['Disciplina', 'Respeito', 'Superação', 'Família'] as const
+
+export type ClassItem = {
+  title: string
+  kicker: string
+  description: string
+  highlight: string
+  image: string
+  alt: string
+  message: string
+}
+
+export const classes: ClassItem[] = [
+  {
+    title: 'Jiu-Jitsu Kids',
+    kicker: 'Para crianças',
+    description:
+      'Aulas pensadas para os pequenos desenvolverem coordenação, autoconfiança e convivência em grupo — com o Jiu-Jitsu como ferramenta de formação.',
+    highlight: 'Disciplina e respeito aprendidos no tatame e levados para a vida.',
+    image: img('kids-podio.jpg'),
+    alt: 'Crianças e jovens da equipe ZMT PTN com medalhas no pódio de um campeonato',
+    message: 'Olá! Quero informações sobre as aulas de Jiu-Jitsu Kids do CT ZMT PTN.',
+  },
+  {
+    title: 'Jiu-Jitsu Adulto',
+    kicker: 'Iniciantes e graduados',
+    description:
+      'Treinos para quem quer começar do zero ou evoluir na faixa, com técnica, condicionamento e a energia de treinar em equipe.',
+    highlight: 'Evolução real, faixa a faixa, com o acompanhamento do professor.',
+    image: img('faixa-azul.jpg'),
+    alt: 'Aluna da ZMT PTN de kimono azul durante luta em campeonato',
+    message: 'Olá! Quero informações sobre as aulas de Jiu-Jitsu Adulto do CT ZMT PTN.',
+  },
+  {
+    title: 'Competição e Graduação',
+    kicker: 'Para quem quer ir além',
+    description:
+      'A equipe representa a ZMT em campeonatos da região e celebra cada nova faixa em cerimônias de graduação ao lado dos mestres da Zé Mário Team.',
+    highlight: 'Cada conquista é fruto de treino — e é comemorada em família.',
+    image: img('graduacao-faixa.jpg'),
+    alt: 'Mestre amarrando a nova faixa em aluno de kimono azul durante graduação',
+    message: 'Olá! Treino Jiu-Jitsu e quero saber como competir e graduar pela ZMT PTN.',
+  },
+]
+
+export type Differential = { icon: LucideIcon; title: string; text: string }
+
+export const differentials: Differential[] = [
+  {
+    icon: ShieldCheck,
+    title: 'Linhagem Zé Mário Team',
+    text: 'Faça parte de uma equipe com história desde 1996, liderada pelo mestre fundador José Mário e pelo Sensei Alves na região.',
+  },
+  {
+    icon: Users,
+    title: 'Professor presente',
+    text: 'O CT é conduzido pelo professor Tarcísio Souza, que acompanha de perto a evolução de cada aluno, das crianças aos adultos.',
+  },
+  {
+    icon: HeartHandshake,
+    title: 'Mais que uma equipe',
+    text: '“ZMT mais que uma equipe — uma família.” Um ambiente de respeito, amizade e apoio mútuo dentro e fora do tatame.',
+  },
+  {
+    icon: Award,
+    title: 'Graduação com propósito',
+    text: 'Faixas conquistadas com treino e entregues em cerimônias de graduação que marcam a trajetória de cada aluno.',
+  },
+  {
+    icon: Medal,
+    title: 'Vivência em campeonatos',
+    text: 'Alunos que representam a ZMT em competições regionais, como a Copa Regional de Jiu-Jitsu em Gandu.',
+  },
+  {
+    icon: Flame,
+    title: 'Formação de caráter',
+    text: 'Como diz a equipe: formando não só atletas, mas grandes seres humanos.',
+  },
+]
+
+export type GalleryItem = { src: string; alt: string; span?: 'tall' | 'wide' }
+
+export const gallery: GalleryItem[] = [
+  { src: img('tatame-oracao.jpg'), alt: 'Atleta ajoelhado em oração sobre o tatame antes da luta', span: 'tall' },
+  { src: img('kids-podio.jpg'), alt: 'Alunos da ZMT PTN comemorando medalhas no pódio' },
+  { src: img('graduacao-faixa.jpg'), alt: 'Cerimônia de graduação: troca de faixa', span: 'tall' },
+  { src: img('equipe-campeonato.jpg'), alt: 'Membro da equipe com camiseta e boné da ZMT em campeonato' },
+  { src: img('absoluto.jpg'), alt: 'Atleta comemora vitória no absoluto faixa branca x faixa azul', span: 'tall' },
+  { src: img('atleta-faixa-branca.jpg'), alt: 'Atleta faixa branca concentrado no tatame, em preto e branco' },
+  { src: img('faixa-azul.jpg'), alt: 'Aluna de kimono azul em luta de campeonato', span: 'tall' },
+  { src: img('atleta-faixa-roxa.jpg'), alt: 'Atleta faixa roxa da ZMT celebrando no palco', span: 'tall' },
+  { src: img('2anos.jpg'), alt: 'Arte comemorativa: CT ZMT PTN 2 anos — forjando guerreiros dentro e fora do tatame' },
+]
