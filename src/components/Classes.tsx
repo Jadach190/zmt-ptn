@@ -1,3 +1,4 @@
+﻿import { LazyImg } from './ui/LazyImg'
 import { ArrowUpRight, Check } from 'lucide-react'
 import { classes } from '../data/content'
 import { contactLink } from '../lib/contact'
@@ -32,17 +33,15 @@ export function Classes() {
             <Reveal key={c.title} delay={i * 0.1}>
               <article className="group flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-line bg-coal transition-all duration-500 ease-out-soft hover:-translate-y-1 hover:border-gold/50">
                 <div className="relative aspect-[4/3] overflow-hidden">
-                  <img
+                  <LazyImg
                     src={c.image}
                     alt={c.alt}
-                    loading="lazy"
-                    decoding="async"
                     width={480}
                     height={360}
                     className="h-full w-full object-cover object-top transition-transform duration-700 ease-out-soft group-hover:scale-105"
                   />
                   <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-coal via-transparent to-transparent" />
-                  <span className="absolute left-5 top-5 rounded-full bg-ink/70 px-3 py-1 font-display text-xs font-semibold uppercase tracking-[0.2em] text-gold backdrop-blur">
+                  <span className="absolute left-5 top-5 rounded-full bg-ink/85 px-3 py-1 font-display text-xs font-semibold uppercase tracking-[0.2em] text-gold">
                     0{i + 1} · {c.kicker}
                   </span>
                 </div>

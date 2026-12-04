@@ -1,4 +1,5 @@
-﻿import { img } from '../lib/assets'
+﻿import { LazyImg } from './ui/LazyImg'
+import { img } from '../lib/assets'
 import { ArrowRight } from 'lucide-react'
 import { contactChannelLabel, contactLink } from '../lib/contact'
 import { Button } from './ui/Button'
@@ -7,11 +8,10 @@ import { Reveal } from './ui/Reveal'
 export function CallToAction() {
   return (
     <section aria-labelledby="cta-title" className="relative overflow-hidden bg-gold text-ink">
-      <img
+      <LazyImg
         src={img('graduacao-faixa.webp')}
         alt=""
         aria-hidden
-        loading="lazy"
         className="absolute inset-y-0 right-0 hidden h-full w-[42%] object-cover object-top mix-blend-multiply opacity-60 grayscale lg:block"
       />
       <div aria-hidden className="absolute inset-y-0 right-[42%] hidden w-40 bg-gradient-to-l from-transparent to-gold lg:block" />

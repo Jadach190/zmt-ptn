@@ -1,4 +1,5 @@
-﻿import { ChevronLeft, ChevronRight, Expand, X } from 'lucide-react'
+﻿import { LazyImg } from './ui/LazyImg'
+import { ChevronLeft, ChevronRight, Expand, X } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { site } from '../config/site'
 import { gallery } from '../data/content'
@@ -73,11 +74,9 @@ export function Gallery() {
                   className="group relative block w-full overflow-hidden rounded-2xl bg-coal"
                   aria-label={`Ampliar foto: ${item.alt}`}
                 >
-                  <img
+                  <LazyImg
                     src={item.src}
                     alt={item.alt}
-                    loading="lazy"
-                    decoding="async"
                     className={`w-full object-cover transition-all duration-700 ease-out-soft group-hover:scale-[1.04] ${
                       item.span === 'tall' ? 'aspect-[3/4]' : item.span === 'wide' ? 'aspect-[3/2]' : 'aspect-square'
                     }`}
