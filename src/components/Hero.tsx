@@ -76,8 +76,8 @@ export function Hero() {
         >
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-line">
             <img
-              src={img('tatame-oracao.jpg')}
-              alt="Atleta da ZMT ajoelhado sobre o tatame, em oração antes de lutar"
+              src={img('atleta-faixa-branca.jpg')}
+              alt="Atleta faixa branca da ZMT, de kimono preto, concentrado no tatame antes da luta"
               width={480}
               height={640}
               fetchPriority="high"
